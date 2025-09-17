@@ -1,0 +1,71 @@
+plugins {
+    id "com.android.application"
+    id "kotlin-android"
+    id "dev.flutter.flutter-gradle-plugin" // Flutter Gradle Plugin
+    id "com.google.gms.google-services" // Google Services Plugin
+}
+
+android {
+    namespace 'com.exploresolo.app' // Ensure this matches your package name in AndroidManifest.xml
+    compileSdk = flutter.compileSdkVersion // Use the Flutter SDK-defined version
+    ndkVersion = flutter.ndkVersion
+
+    defaultConfig {
+        applicationId "com.exploresolo.app" // Unique application ID
+        minSdkVersion 23 // Firebase requires at least SDK 23
+        targetSdk = flutter.targetSdkVersion // Defined in Flutter SDK
+        versionCode flutter.versionCode // Define in pubspec.yaml
+        versionName flutter.versionName // Define in pubspec.yaml
+    }
+
+    signingConfigs {
+    release {
+        storeFile file("C:/Users/ASUS/your_keystore.jks")
+        storePassword ("Suhasr@12")
+        keyAlias ("explore-solo")
+        keyPassword ("Suhasr@12")
+    }
+}
+
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    kotlinOptions {
+        jvmTarget = "1.8"
+    }
+
+    buildTypes {
+        release {
+            // Signing config for release builds
+            signingConfig signingConfigs.release
+            // Optimize release builds
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+}
+
+flutter {
+    source "../.."
+}
+
+dependencies {
+    // Firebase BoM (Bill of Materials)
+    implementation platform('com.google.firebase:firebase-bom:33.7.0')
+
+    // Firebase dependencies (add as needed)
+    implementation 'com.google.firebase:firebase-analytics'
+    implementation 'com.google.firebase:firebase-auth'
+    implementation 'com.google.firebase:firebase-firestore'
+
+    // Optional: Add other dependencies based on your requirements
+    implementation 'com.google.android.gms:play-services-location' // Location services
+    implementation 'com.google.android.gms:play-services-maps:18.1.0'
+
+}
+
+apply plugin: 'com.google.gms.google-services' // Google Services Plugin

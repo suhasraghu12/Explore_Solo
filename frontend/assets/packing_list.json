@@ -1,0 +1,244 @@
+{
+  "packing_list": {
+    "clothing": {
+      "sunny": [
+        {
+          "type": "Shorts",
+          "quantity_per_day": 0.5
+        },
+        {
+          "type": "Swimwear",
+          "quantity_per_trip": 1
+        },
+        {
+          "type": "Hat/Cap",
+          "quantity_per_trip": 1
+        }
+      ],
+      "cold": [
+        {
+          "type": "Sweaters",
+          "quantity_per_day": 1
+        },
+        {
+          "type": "Jackets",
+          "quantity_per_trip": 1
+        },
+        {
+          "type": "Thermal Wear",
+          "quantity_per_day": 1
+        },
+        {
+          "type": "Gloves",
+          "quantity_per_trip": 1
+        }
+      ],
+      "rainy": [
+        {
+          "type": "Waterproof Jacket",
+          "quantity_per_trip": 1
+        },
+        {
+          "type": "Umbrella",
+          "quantity_per_trip": 1
+        },
+        {
+          "type": "Quick-Dry Pants",
+          "quantity_per_day": 1
+        }
+      ],
+      "general": [
+        {
+          "type": "T-Shirts",
+          "quantity_per_day": 1
+        },
+        {
+          "type": "Pants",
+          "quantity_per_day": 0.5
+        },
+        {
+          "type": "Socks",
+          "quantity_per_day": 1
+        },
+        {
+          "type": "Undergarments",
+          "quantity_per_day": 1
+        }
+      ]
+    },
+    "accessories": {
+      "sunny": [
+        {
+          "type": "Sunglasses",
+          "quantity_per_trip": 1
+        },
+        {
+          "type": "Sunscreen",
+          "quantity_per_trip": 1
+        }
+      ],
+      "cold": [
+        {
+          "type": "Scarf",
+          "quantity_per_trip": 1
+        },
+        {
+          "type": "Thermal Gloves",
+          "quantity_per_trip": 1
+        }
+      ],
+      "adventure": [
+        {
+          "type": "Hiking Boots",
+          "quantity_per_trip": 1
+        },
+        {
+          "type": "Trekking Poles",
+          "quantity_per_trip": 1
+        }
+      ]
+    },
+    "personal_care": {
+      "general": [
+        {
+          "type": "Toiletries Kit",
+          "items": [
+            "Toothbrush",
+            "Toothpaste",
+            "Soap",
+            "Shampoo",
+            "Comb/Brush"
+          ]
+        },
+        {
+          "type": "Lip Balm",
+          "quantity_per_trip": 1
+        }
+      ],
+      "sunny": [
+        {
+          "type": "High-SPF Sunscreen",
+          "quantity_per_trip": 1
+        }
+      ],
+      "cold": [
+        {
+          "type": "Moisturizer",
+          "quantity_per_trip": 1
+        }
+      ]
+    },
+    "gadgets": {
+      "general": [
+        {
+          "type": "Power Bank",
+          "quantity_per_trip": 1
+        },
+        {
+          "type": "Phone Charger",
+          "quantity_per_trip": 1
+        }
+      ],
+      "adventure": [
+        {
+          "type": "Action Camera",
+          "quantity_per_trip": 1
+        }
+      ],
+      "leisure": [
+        {
+          "type": "Headphones",
+          "quantity_per_trip": 1
+        }
+      ]
+    },
+    "documents": {
+      "general": [
+        {
+          "type": "Passport",
+          "required": true
+        },
+        {
+          "type": "ID Card",
+          "required": true
+        },
+        {
+          "type": "Travel Tickets",
+          "required": true
+        },
+        {
+          "type": "Travel Insurance",
+          "required": true
+        }
+      ],
+      "international": [
+        {
+          "type": "Visa Documents",
+          "required": true
+        }
+      ]
+    },
+    "emergency_items": {
+      "general": [
+        {
+          "type": "First Aid Kit",
+          "items": [
+            "Bandages",
+            "Pain Relievers",
+            "Antiseptic Cream"
+          ]
+        },
+        {
+          "type": "Medications",
+          "quantity_per_trip": "As Needed"
+        }
+      ],
+      "adventure": [
+        {
+          "type": "Emergency Blanket",
+          "quantity_per_trip": 1
+        },
+        {
+          "type": "Whistle",
+          "quantity_per_trip": 1
+        }
+      ]
+    },
+    "food_snacks": {
+      "general": [
+        {
+          "type": "Energy Bars",
+          "quantity_per_day": 1
+        },
+        {
+          "type": "Reusable Water Bottle",
+          "quantity_per_trip": 1
+        }
+      ]
+    },
+    "miscellaneous": {
+      "general": [
+        {
+          "type": "Backpack",
+          "quantity_per_trip": 1
+        },
+        {
+          "type": "Daypack",
+          "quantity_per_trip": 1
+        }
+      ],
+      "rainy": [
+        {
+          "type": "Waterproof Backpack Cover",
+          "quantity_per_trip": 1
+        }
+      ],
+      "leisure": [
+        {
+          "type": "Travel Guidebook",
+          "quantity_per_trip": 1
+        }
+      ]
+    }
+  }
+}

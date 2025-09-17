@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "745233233424",
+    "project_id": "exploresolo-31bda",
+    "storage_bucket": "exploresolo-31bda.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:745233233424:android:fcbf9c59ea683c6eeefc95",
+        "android_client_info": {
+          "package_name": "com.exploresolo.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBs9KQezAz4FDZJlQjW3WgHzWJoR-wTvNQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
