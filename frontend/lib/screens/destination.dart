@@ -785,7 +785,7 @@ class _DestinationScreenState extends State<DestinationScreen> with TickerProvid
   late TabController _tabController;
   String selectedLocation = '';
   final TextEditingController _searchController = TextEditingController();
-  final String googleApiKey = 'AIzaSyDkHTHE8ll2oNXD0_j66gkmrpMW3n1o9hA';
+  final String googleApiKey = 'GOOGLE_API';
 
   @override
   void initState() {
@@ -1125,7 +1125,7 @@ class AddDestinationScreen extends StatefulWidget {
 
 class _AddDestinationScreenState extends State<AddDestinationScreen> {
   final _formKey = GlobalKey<FormState>();
-  final String googleApiKey = 'AIzaSyDkHTHE8ll2oNXD0_j66gkmrpMW3n1o9hA';
+  final String googleApiKey = 'GOOGLE_API';
 
   final TextEditingController _nameController = TextEditingController();
   final TextEditingController _locationController = TextEditingController();
